@@ -1,0 +1,7 @@
+{
+  "name": "NeuroAdapt: Multi-Modal Learning Hub",
+  "description": "An inclusive content converter and AI assistant tailored for neurodivergent learning styles, providing visual, auditory, and simplified text adaptations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
